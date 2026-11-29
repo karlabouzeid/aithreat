@@ -1,53 +1,5 @@
 [
   {
-    "id": "moldova-ai-cyberattack-1m-identities",
-    "date": "2026-10-30",
-    "title": "AI-assisted cyberattack in Moldova threatens 1 million identities",
-    "category": "State actor AI ops",
-    "direction": "with-ai",
-    "severity": "high",
-    "country": "MD",
-    "region": "Europe",
-    "target": "Moldovan identity data (target not specified)",
-    "loss_usd": null,
-    "summary": "upday News reports a cyberattack using AI in Moldova that threatens 1 million identities. The headline gives no further details.",
-    "actor": "Unknown",
-    "actor_type": "unknown",
-    "sector": "Unknown",
-    "attribution": "Unknown; the headline names no actor.",
-    "motive": "Unknown",
-    "vector": "Reported as an attack using AI; specific method unknown.",
-    "root_cause": "Unknown",
-    "impact": "About 1 million identities reportedly threatened; whether data was stolen is not stated.",
-    "response": "Unknown",
-    "status": "under investigation",
-    "cve": null,
-    "young_people": false,
-    "setting": null,
-    "age_group": null,
-    "confidence": 0.45,
-    "source": "upday News",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2tHZVBVbG5LaFNCVkZ2NFM5Y25SRnlIQ0kyS2FwRXNCMEFKN1Vjb2hBWUdBNm9IR2QxZ0kwZVBfR25nX3NDV1VTbE5DN2MxbURMRlljRFoxZ24yR0R5SEtqY2JJeTBfcGxuaTMwRlBKWjREU3pxTEZ2cDRnSEkzX3FUNHNjUjV0QVdjVXJPU3VJV0JxVmVBTFFpQTZKa29sOHRPUng2YUJwc1k?oc=5",
-    "sources": [
-      {
-        "name": "upday News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZ2tHZVBVbG5LaFNCVkZ2NFM5Y25SRnlIQ0kyS2FwRXNCMEFKN1Vjb2hBWUdBNm9IR2QxZ0kwZVBfR25nX3NDV1VTbE5DN2MxbURMRlljRFoxZ24yR0R5SEtqY2JJeTBfcGxuaTMwRlBKWjREU3pxTEZ2cDRnSEkzX3FUNHNjUjV0QVdjVXJPU3VJV0JxVmVBTFFpQTZKa29sOHRPUng2YUJwc1k?oc=5"
-      }
-    ],
-    "timeline": [
-      {
-        "date": "2026-10-30",
-        "event": "Reported by upday News"
-      }
-    ],
-    "verified": false,
-    "drafted_at": "2026-10-30T12:35:43Z",
-    "wire_id": "2e130c4e31bb",
-    "first_seen": "2026-10-30T12:35:43Z",
-    "first_published": "2026-10-29T07:52:43Z",
-    "updated_at": "2026-10-30T12:35:43Z"
-  },
-  {
     "id": "honduras-ai-girlfriend-romance-scam",
     "date": "2026-10-30",
     "title": "Honduran man reports romance scam by AI-created 'girlfriend', loses L15,000",
