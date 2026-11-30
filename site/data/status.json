@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-30T15:35:44Z",
+  "updated_at": "2026-11-30T16:05:42Z",
   "wire_items": 800,
-  "new_items": 838,
+  "new_items": 774,
   "candidates": 26,
   "incidents": 568,
   "feeds_ok": [
@@ -14,6 +14,7 @@
     "CyberScoop",
     "Krebs on Security",
     "WIRED Security",
+    "Help Net Security",
     "Infosecurity Magazine",
     "TechCrunch Security",
     "Unit 42",
@@ -82,7 +83,6 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Help Net Security",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
     "European Commission"
