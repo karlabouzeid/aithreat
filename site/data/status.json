@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T10:05:47Z",
+  "updated_at": "2026-11-30T10:35:50Z",
   "wire_items": 800,
-  "new_items": 762,
-  "candidates": 30,
+  "new_items": 826,
+  "candidates": 28,
   "incidents": 568,
   "feeds_ok": [
     "BleepingComputer",
@@ -27,7 +27,6 @@
     "Google News (English)",
     "Google News (Français)",
     "Google News (Español)",
-    "Google News (العربية)",
     "Google News (中文)",
     "Google News (Русский)",
     "CrowdStrike",
@@ -63,6 +62,7 @@
     "Financial Stability Board",
     "ECB press",
     "ECB banking supervision",
+    "Federal Reserve press",
     "Federal Reserve speeches",
     "Bank of England",
     "UK FCA",
@@ -75,17 +75,17 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
+    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Google News (العربية)",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "Federal Reserve press",
-    "European Commission",
-    "US FDA"
+    "European Commission"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
