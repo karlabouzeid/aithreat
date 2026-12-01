@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T06:35:40Z",
+  "updated_at": "2026-12-01T07:05:44Z",
   "wire_items": 800,
-  "new_items": 778,
+  "new_items": 770,
   "candidates": 24,
   "incidents": 568,
   "feeds_ok": [
@@ -36,7 +36,6 @@
     "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
-    "Zscaler ThreatLabz",
     "Proofpoint",
     "Recorded Future",
     "Wiz Research",
@@ -83,6 +82,7 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Zscaler ThreatLabz",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
     "European Commission"
