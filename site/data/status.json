@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T08:05:42Z",
+  "updated_at": "2026-12-03T08:35:41Z",
   "wire_items": 800,
-  "new_items": 799,
+  "new_items": 778,
   "candidates": 10,
   "incidents": 568,
   "feeds_ok": [
@@ -27,6 +27,7 @@
     "Google News (English)",
     "Google News (Français)",
     "Google News (Español)",
+    "Google News (العربية)",
     "Google News (中文)",
     "Google News (Русский)",
     "CrowdStrike",
@@ -67,7 +68,6 @@
     "Bank of England",
     "UK FCA",
     "US SEC",
-    "Council of the EU",
     "European Parliament",
     "EDPB",
     "UK NCSC news",
@@ -82,10 +82,10 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Google News (العربية)",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "European Commission"
+    "European Commission",
+    "Council of the EU"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
