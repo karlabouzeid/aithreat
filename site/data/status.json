@@ -1,12 +1,11 @@
 {
-  "updated_at": "2026-12-03T09:05:43Z",
+  "updated_at": "2026-12-03T09:35:41Z",
   "wire_items": 800,
-  "new_items": 783,
+  "new_items": 775,
   "candidates": 10,
   "incidents": 568,
   "feeds_ok": [
     "BleepingComputer",
-    "The Record",
     "The Hacker News",
     "SecurityWeek",
     "Dark Reading",
@@ -83,6 +82,7 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "The Record",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
     "European Commission"
