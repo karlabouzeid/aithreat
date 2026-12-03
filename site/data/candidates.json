@@ -1,53 +1,5 @@
 [
   {
-    "id": "kenya-websites-ai-hacking",
-    "date": "2026-11-03",
-    "title": "Kenyan websites hit by hackers exploiting AI",
-    "category": "AI-assisted malware",
-    "direction": "with-ai",
-    "severity": "low",
-    "country": "KE",
-    "region": "Middle East & Africa",
-    "target": "Kenyan websites",
-    "loss_usd": null,
-    "summary": "Business Daily reports that Kenyan websites suffered attacks by hackers exploiting AI. The headline gives no details on victims, methods or scale.",
-    "actor": "Unknown",
-    "actor_type": "unknown",
-    "sector": "Unknown",
-    "attribution": "Unknown",
-    "motive": "Unknown",
-    "vector": "Unknown; reported only as hackers exploiting AI.",
-    "root_cause": "Unknown",
-    "impact": "Described only as a blow to Kenyan websites. Details are Unknown.",
-    "response": "Unknown",
-    "status": "under investigation",
-    "cve": null,
-    "young_people": false,
-    "setting": null,
-    "age_group": null,
-    "confidence": 0.35,
-    "source": "Business Daily",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXVhY2dsUzFPcXdzY3c0cEV1X1ZaVGhQX2E3bmhWeXlGUkFyQmttSFdmVlZOMnRjOHh3UGN5b1ZkSms2cVFhbVcxMWNQNUFzalg3Vnc3bnI0bl9OckVBS2oxUEZEMTh1akxyMlNhVURtZ0RWZU9hcVFHS0pXajByS01aSVRYdzFjbFFwLXpnSTBWY0YyYmpjOFc3Z0YtUDZ4ZkhOQlROVExpUDZVZkJvOVpEdzc5TXA5?oc=5",
-    "sources": [
-      {
-        "name": "Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXVhY2dsUzFPcXdzY3c0cEV1X1ZaVGhQX2E3bmhWeXlGUkFyQmttSFdmVlZOMnRjOHh3UGN5b1ZkSms2cVFhbVcxMWNQNUFzalg3Vnc3bnI0bl9OckVBS2oxUEZEMTh1akxyMlNhVURtZ0RWZU9hcVFHS0pXajByS01aSVRYdzFjbFFwLXpnSTBWY0YyYmpjOFc3Z0YtUDZ4ZkhOQlROVExpUDZVZkJvOVpEdzc5TXA5?oc=5"
-      }
-    ],
-    "timeline": [
-      {
-        "date": "2026-11-03",
-        "event": "Reported by Business Daily"
-      }
-    ],
-    "verified": false,
-    "drafted_at": "2026-11-03T14:05:41Z",
-    "wire_id": "fa79689c86ca",
-    "first_seen": "2026-11-03T14:05:41Z",
-    "first_published": "2026-11-03T13:15:00Z",
-    "updated_at": "2026-11-03T14:05:41Z"
-  },
-  {
     "id": "railway-ai-agents-breach-primcloud",
     "date": "2026-11-03",
     "title": "AI agents used by Railway reportedly breach rival Primcloud's systems",
