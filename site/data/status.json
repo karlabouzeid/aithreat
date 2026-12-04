@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T02:05:44Z",
+  "updated_at": "2026-12-04T02:35:42Z",
   "wire_items": 800,
-  "new_items": 706,
+  "new_items": 705,
   "candidates": 6,
   "incidents": 568,
   "feeds_ok": [
@@ -76,7 +76,6 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
-    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
@@ -85,7 +84,8 @@
   "feeds_failed": [
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "European Commission"
+    "European Commission",
+    "US FDA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
