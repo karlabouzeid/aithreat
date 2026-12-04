@@ -196,29 +196,28 @@
     "other": 1
   },
   "2026-12-01": {
-    "incident": 2,
-    "other": 9,
+    "other": 5,
     "policy": 1,
     "vulnerability": 1
   },
   "2026-12-02": {
-    "incident": 17,
-    "other": 141,
+    "incident": 16,
+    "other": 139,
     "policy": 2,
     "vulnerability": 2
   },
   "2026-12-03": {
-    "incident": 59,
+    "incident": 58,
     "other": 254,
     "policy": 2,
     "research": 1,
     "vulnerability": 6
   },
   "2026-12-04": {
-    "incident": 80,
-    "other": 205,
+    "incident": 85,
+    "other": 209,
     "policy": 5,
     "research": 3,
-    "vulnerability": 10
+    "vulnerability": 11
   }
 }
