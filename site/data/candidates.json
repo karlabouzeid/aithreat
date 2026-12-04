@@ -1,53 +1,5 @@
 [
   {
-    "id": "india-fintech-hit-by-4-public-ai-tools",
-    "date": "2026-11-04",
-    "title": "India says hackers used four public AI tools against fintechs",
-    "category": "AI-assisted malware",
-    "direction": "with-ai",
-    "severity": "medium",
-    "country": "IN",
-    "region": "Asia-Pacific",
-    "target": "Indian fintech companies",
-    "loss_usd": null,
-    "summary": "A report says India stated that hackers used four publicly available AI tools to attack fintech companies. The headline gives no victims, tools or losses.",
-    "actor": "Unknown",
-    "actor_type": "unknown",
-    "sector": "Financial services",
-    "attribution": "Unknown. The headline attributes the statement to India without naming the agency or the attackers.",
-    "motive": "Unknown",
-    "vector": "Four public AI tools used by the attackers; which tools and how is not stated.",
-    "root_cause": "Unknown",
-    "impact": "Fintech firms were reportedly hit. Scale, losses and affected companies are not stated.",
-    "response": "Unknown",
-    "status": "under investigation",
-    "cve": null,
-    "young_people": false,
-    "setting": null,
-    "age_group": null,
-    "confidence": 0.4,
-    "source": "FourWeekMBA",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3kxc0U5MTNmNWp6QlJQWS1DUkdIUG1xNXFxS1ZMcEJuOE1tNTdSUFB4SkF5eE83YVd6MVh3ekszcW9tY0ZNT1Rzdml4YzZmZ2hyZEtYeVFQVEF1ODdrRWhhSS0wNUZmb19wdF9rdWR5T3FlWlZvOUxqUHJjTTZaSUtIR0Z1OWlURXB2M1NB?oc=5",
-    "sources": [
-      {
-        "name": "FourWeekMBA",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3kxc0U5MTNmNWp6QlJQWS1DUkdIUG1xNXFxS1ZMcEJuOE1tNTdSUFB4SkF5eE83YVd6MVh3ekszcW9tY0ZNT1Rzdml4YzZmZ2hyZEtYeVFQVEF1ODdrRWhhSS0wNUZmb19wdF9rdWR5T3FlWlZvOUxqUHJjTTZaSUtIR0Z1OWlURXB2M1NB?oc=5"
-      }
-    ],
-    "timeline": [
-      {
-        "date": "2026-11-04",
-        "event": "Reported by FourWeekMBA"
-      }
-    ],
-    "verified": false,
-    "drafted_at": "2026-11-04T18:52:03Z",
-    "wire_id": "a389f1931020",
-    "first_seen": "2026-11-04T18:52:03Z",
-    "first_published": "2026-11-04T18:34:36Z",
-    "updated_at": "2026-11-04T18:52:03Z"
-  },
-  {
     "id": "mg-core-bed-regulation-deaths",
     "date": "2026-11-05",
     "title": "Minas Gerais bed-regulation platform Core/MG linked to patient deaths awaiting ICU",
