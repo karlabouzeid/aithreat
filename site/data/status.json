@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T07:05:41Z",
+  "updated_at": "2026-12-04T07:35:41Z",
   "wire_items": 800,
-  "new_items": 733,
+  "new_items": 736,
   "candidates": 6,
   "incidents": 568,
   "feeds_ok": [
@@ -68,6 +68,7 @@
     "Bank of England",
     "UK FCA",
     "US SEC",
+    "European Commission",
     "Council of the EU",
     "European Parliament",
     "EDPB",
@@ -84,8 +85,7 @@
   ],
   "feeds_failed": [
     "US court filings (CourtListener)",
-    "Reddit r/netsec",
-    "European Commission"
+    "Reddit r/netsec"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
