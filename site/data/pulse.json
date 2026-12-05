@@ -205,21 +205,22 @@
     "vulnerability": 2
   },
   "2026-12-03": {
-    "incident": 45,
-    "other": 196,
+    "incident": 43,
+    "other": 195,
     "policy": 1,
     "vulnerability": 4
   },
   "2026-12-04": {
     "incident": 99,
-    "other": 253,
+    "other": 254,
     "policy": 6,
     "research": 3,
     "vulnerability": 11
   },
   "2026-12-05": {
     "incident": 18,
-    "other": 55,
+    "other": 56,
+    "policy": 1,
     "research": 1,
     "vulnerability": 1
   }
