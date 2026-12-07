@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T08:05:43Z",
+  "updated_at": "2026-12-07T08:10:43Z",
   "wire_items": 800,
-  "new_items": 825,
+  "new_items": 821,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -32,7 +32,6 @@
     "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
-    "Check Point Research",
     "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
@@ -84,6 +83,7 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Check Point Research",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
