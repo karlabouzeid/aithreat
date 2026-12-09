@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T20:35:40Z",
+  "updated_at": "2026-12-09T21:05:43Z",
   "wire_items": 800,
-  "new_items": 780,
+  "new_items": 770,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -54,7 +54,6 @@
     "GitHub new repositories",
     "Europol",
     "FBI IC3 alerts",
-    "Google News chatbot harm (EN)",
     "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
     "Google News chatbot harm (ES)",
@@ -85,7 +84,8 @@
   ],
   "feeds_failed": [
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "Google News chatbot harm (EN)"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
