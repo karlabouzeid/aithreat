@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T18:35:41Z",
+  "updated_at": "2026-12-09T18:53:02Z",
   "wire_items": 800,
-  "new_items": 795,
+  "new_items": 788,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -63,9 +63,9 @@
     "Financial Stability Board",
     "ECB press",
     "ECB banking supervision",
+    "Federal Reserve press",
     "Federal Reserve speeches",
     "Bank of England",
-    "UK FCA",
     "US SEC",
     "European Commission",
     "Council of the EU",
@@ -85,7 +85,7 @@
   "feeds_failed": [
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "Federal Reserve press"
+    "UK FCA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
