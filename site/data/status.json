@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T05:35:44Z",
+  "updated_at": "2026-12-10T06:05:40Z",
   "wire_items": 800,
-  "new_items": 767,
+  "new_items": 768,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -36,6 +36,7 @@
     "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
+    "Zscaler ThreatLabz",
     "Proofpoint",
     "Recorded Future",
     "Wiz Research",
@@ -54,6 +55,7 @@
     "Europol",
     "FBI IC3 alerts",
     "Google News chatbot harm (EN)",
+    "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
     "Google News chatbot harm (ES)",
     "BIS press releases",
@@ -82,10 +84,8 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Zscaler ThreatLabz",
     "US court filings (CourtListener)",
-    "Reddit r/netsec",
-    "Google News chatbot harm (العربية)"
+    "Reddit r/netsec"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
