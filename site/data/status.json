@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T15:35:45Z",
+  "updated_at": "2026-12-12T16:05:42Z",
   "wire_items": 800,
-  "new_items": 735,
+  "new_items": 799,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -57,6 +57,7 @@
     "Google News chatbot harm (EN)",
     "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
+    "Google News chatbot harm (ES)",
     "BIS press releases",
     "BIS central bankers speeches",
     "Financial Stability Board",
@@ -79,13 +80,12 @@
     "US FDA",
     "US Election Assistance Commission",
     "UN News",
-    "Elysee (France)"
+    "Elysee (France)",
+    "Google News (official warnings)"
   ],
   "feeds_failed": [
     "US court filings (CourtListener)",
-    "Reddit r/netsec",
-    "Google News chatbot harm (ES)",
-    "Google News (official warnings)"
+    "Reddit r/netsec"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
