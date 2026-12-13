@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:35:38Z",
+  "updated_at": "2026-12-13T22:05:40Z",
   "wire_items": 800,
   "new_items": 830,
   "candidates": 0,
@@ -77,7 +77,6 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
-    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
@@ -85,7 +84,8 @@
   ],
   "feeds_failed": [
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "US FDA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
