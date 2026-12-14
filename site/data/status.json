@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T08:05:44Z",
+  "updated_at": "2026-12-14T08:35:41Z",
   "wire_items": 800,
-  "new_items": 842,
+  "new_items": 840,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -32,7 +32,6 @@
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
-    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -76,6 +75,7 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
+    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
@@ -83,9 +83,9 @@
   ],
   "feeds_failed": [
     "The Register",
+    "Kaspersky Securelist",
     "US court filings (CourtListener)",
-    "Reddit r/netsec",
-    "US FDA"
+    "Reddit r/netsec"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
