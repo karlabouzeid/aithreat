@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15T12:35:38Z",
+  "updated_at": "2026-12-15T13:05:38Z",
   "wire_items": 800,
-  "new_items": 839,
+  "new_items": 788,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -63,7 +63,6 @@
     "Financial Stability Board",
     "ECB press",
     "ECB banking supervision",
-    "Federal Reserve press",
     "Federal Reserve speeches",
     "Bank of England",
     "UK FCA",
@@ -80,12 +79,13 @@
     "US FDA",
     "US Election Assistance Commission",
     "UN News",
-    "Elysee (France)",
-    "Google News (official warnings)"
+    "Elysee (France)"
   ],
   "feeds_failed": [
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "Federal Reserve press",
+    "Google News (official warnings)"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
