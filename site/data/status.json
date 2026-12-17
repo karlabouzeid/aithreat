@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T20:05:51Z",
+  "updated_at": "2026-12-17T20:35:41Z",
   "wire_items": 800,
-  "new_items": 737,
+  "new_items": 792,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -42,7 +42,6 @@
     "Wiz Research",
     "Embrace The Red",
     "Trail of Bits",
-    "UK NCSC",
     "CERT-FR",
     "arXiv cs.CR",
     "Schneier on Security",
@@ -55,7 +54,6 @@
     "Europol",
     "FBI IC3 alerts",
     "Google News chatbot harm (EN)",
-    "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
     "Google News chatbot harm (ES)",
     "BIS press releases",
@@ -72,7 +70,6 @@
     "Council of the EU",
     "European Parliament",
     "EDPB",
-    "UK NCSC news",
     "CISA news",
     "UK government news",
     "UK DSIT",
@@ -80,12 +77,15 @@
     "US FDA",
     "US Election Assistance Commission",
     "UN News",
-    "Elysee (France)"
+    "Elysee (France)",
+    "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "UK NCSC",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "Google News (official warnings)"
+    "Google News chatbot harm (العربية)",
+    "UK NCSC news"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
