@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T08:35:41Z",
+  "updated_at": "2026-12-17T09:05:38Z",
   "wire_items": 800,
-  "new_items": 812,
+  "new_items": 816,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -54,7 +54,6 @@
     "GitHub new repositories",
     "Europol",
     "FBI IC3 alerts",
-    "Google News chatbot harm (EN)",
     "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
     "Google News chatbot harm (ES)",
@@ -63,7 +62,6 @@
     "Financial Stability Board",
     "ECB press",
     "ECB banking supervision",
-    "Federal Reserve press",
     "Federal Reserve speeches",
     "Bank of England",
     "UK FCA",
@@ -85,7 +83,9 @@
   ],
   "feeds_failed": [
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "Google News chatbot harm (EN)",
+    "Federal Reserve press"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
