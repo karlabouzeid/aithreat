@@ -1,14 +1,16 @@
 {
-  "updated_at": "2026-12-18T02:06:04Z",
+  "updated_at": "2026-12-18T02:12:54Z",
   "wire_items": 800,
-  "new_items": 800,
+  "new_items": 791,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
     "BleepingComputer",
+    "The Record",
     "The Hacker News",
     "SecurityWeek",
     "Dark Reading",
+    "The Register",
     "CyberScoop",
     "Krebs on Security",
     "WIRED Security",
@@ -61,6 +63,7 @@
     "Financial Stability Board",
     "ECB press",
     "ECB banking supervision",
+    "Federal Reserve press",
     "Federal Reserve speeches",
     "Bank of England",
     "UK FCA",
@@ -81,11 +84,8 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "The Record",
-    "The Register",
     "US court filings (CourtListener)",
-    "Reddit r/netsec",
-    "Federal Reserve press"
+    "Reddit r/netsec"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
