@@ -240,26 +240,26 @@
   },
   "2026-12-15": {
     "incident": 2,
-    "other": 24,
+    "other": 22,
     "policy": 1
   },
   "2026-12-16": {
     "incident": 33,
-    "other": 278,
+    "other": 277,
     "policy": 5,
     "research": 4,
-    "vulnerability": 16
+    "vulnerability": 12
   },
   "2026-12-17": {
-    "incident": 63,
-    "other": 298,
+    "incident": 62,
+    "other": 300,
     "policy": 7,
     "research": 7,
     "vulnerability": 17
   },
   "2026-12-18": {
-    "incident": 9,
-    "other": 35,
+    "incident": 10,
+    "other": 40,
     "research": 1
   }
 }
