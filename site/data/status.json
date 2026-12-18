@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:35:45Z",
+  "updated_at": "2026-12-18T06:05:58Z",
   "wire_items": 800,
-  "new_items": 802,
+  "new_items": 819,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -10,7 +10,6 @@
     "The Hacker News",
     "SecurityWeek",
     "Dark Reading",
-    "The Register",
     "CyberScoop",
     "Krebs on Security",
     "WIRED Security",
@@ -84,6 +83,7 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "The Register",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
