@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T14:35:50Z",
+  "updated_at": "2026-12-18T15:05:57Z",
   "wire_items": 800,
-  "new_items": 827,
+  "new_items": 832,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -28,7 +28,6 @@
     "Google News (Français)",
     "Google News (Español)",
     "Google News (العربية)",
-    "Google News (中文)",
     "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
@@ -77,15 +76,16 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
-    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Google News (中文)",
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "US FDA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
