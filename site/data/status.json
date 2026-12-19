@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-19T19:05:48Z",
+  "updated_at": "2026-12-19T19:35:46Z",
   "wire_items": 800,
-  "new_items": 857,
+  "new_items": 847,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -29,6 +29,7 @@
     "Google News (Español)",
     "Google News (العربية)",
     "Google News (中文)",
+    "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
@@ -83,7 +84,6 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Google News (Русский)",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
