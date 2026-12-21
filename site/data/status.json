@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T05:35:46Z",
+  "updated_at": "2026-12-21T06:05:47Z",
   "wire_items": 800,
-  "new_items": 858,
+  "new_items": 877,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -14,7 +14,6 @@
     "CyberScoop",
     "Krebs on Security",
     "WIRED Security",
-    "Help Net Security",
     "Infosecurity Magazine",
     "TechCrunch Security",
     "Unit 42",
@@ -25,6 +24,7 @@
     "BBC Technology",
     "The Guardian Technology",
     "Google News (English)",
+    "Google News (Français)",
     "Google News (Español)",
     "Google News (العربية)",
     "Google News (中文)",
@@ -83,7 +83,7 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Google News (Français)",
+    "Help Net Security",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
