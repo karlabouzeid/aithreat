@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T12:35:47Z",
+  "updated_at": "2026-12-22T13:06:12Z",
   "wire_items": 800,
-  "new_items": 847,
+  "new_items": 841,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -25,7 +25,6 @@
     "BBC Technology",
     "The Guardian Technology",
     "Google News (English)",
-    "Google News (Français)",
     "Google News (Español)",
     "Google News (العربية)",
     "Google News (中文)",
@@ -54,7 +53,6 @@
     "GitHub new repositories",
     "Europol",
     "FBI IC3 alerts",
-    "Google News chatbot harm (EN)",
     "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
     "Google News chatbot harm (ES)",
@@ -84,8 +82,10 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Google News (Français)",
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "Google News chatbot harm (EN)"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
