@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T07:01:25Z",
+  "updated_at": "2026-12-22T07:06:00Z",
   "wire_items": 800,
-  "new_items": 839,
+  "new_items": 823,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -25,8 +25,8 @@
     "BBC Technology",
     "The Guardian Technology",
     "Google News (English)",
-    "Google News (Français)",
     "Google News (Español)",
+    "Google News (العربية)",
     "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
@@ -55,6 +55,7 @@
     "Google News chatbot harm (EN)",
     "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
+    "Google News chatbot harm (ES)",
     "BIS press releases",
     "BIS central bankers speeches",
     "Financial Stability Board",
@@ -74,18 +75,17 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
-    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Google News (العربية)",
+    "Google News (Français)",
     "Google News (中文)",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "Google News chatbot harm (ES)"
+    "US FDA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
