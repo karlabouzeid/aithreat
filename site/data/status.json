@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T06:05:45Z",
+  "updated_at": "2026-12-23T06:35:47Z",
   "wire_items": 800,
-  "new_items": 749,
+  "new_items": 835,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -27,7 +27,6 @@
     "Google News (English)",
     "Google News (Français)",
     "Google News (Español)",
-    "Google News (العربية)",
     "Google News (中文)",
     "Google News (Русский)",
     "CrowdStrike",
@@ -79,13 +78,14 @@
     "US FDA",
     "US Election Assistance Commission",
     "UN News",
-    "Elysee (France)"
+    "Elysee (France)",
+    "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Google News (العربية)",
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "Google News chatbot harm (العربية)",
-    "Google News (official warnings)"
+    "Google News chatbot harm (العربية)"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
