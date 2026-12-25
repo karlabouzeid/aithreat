@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T16:05:48Z",
+  "updated_at": "2026-12-25T16:30:44Z",
   "wire_items": 800,
-  "new_items": 851,
+  "new_items": 838,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -10,7 +10,6 @@
     "The Hacker News",
     "SecurityWeek",
     "Dark Reading",
-    "The Register",
     "CyberScoop",
     "Krebs on Security",
     "WIRED Security",
@@ -33,7 +32,6 @@
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
-    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -54,8 +52,6 @@
     "GitHub new repositories",
     "Europol",
     "FBI IC3 alerts",
-    "Google News chatbot harm (EN)",
-    "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
     "Google News chatbot harm (ES)",
     "BIS press releases",
@@ -77,15 +73,19 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
-    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "The Register",
+    "Kaspersky Securelist",
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "Google News chatbot harm (EN)",
+    "Google News chatbot harm (العربية)",
+    "US FDA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
