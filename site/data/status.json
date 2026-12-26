@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T01:35:59Z",
+  "updated_at": "2026-12-26T01:44:56Z",
   "wire_items": 800,
-  "new_items": 837,
+  "new_items": 838,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -32,6 +32,7 @@
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
+    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -83,7 +84,6 @@
   ],
   "feeds_failed": [
     "The Register",
-    "Kaspersky Securelist",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
