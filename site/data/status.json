@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T03:05:45Z",
+  "updated_at": "2026-12-27T03:35:45Z",
   "wire_items": 800,
-  "new_items": 768,
+  "new_items": 867,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -14,6 +14,7 @@
     "CyberScoop",
     "Krebs on Security",
     "WIRED Security",
+    "Help Net Security",
     "Infosecurity Magazine",
     "TechCrunch Security",
     "Unit 42",
@@ -44,10 +45,12 @@
     "UK NCSC",
     "CERT-FR",
     "arXiv cs.CR",
+    "Schneier on Security",
     "GBHackers",
     "404 Media",
     "CISA KEV (AI products)",
     "GitHub Advisory Database (AI packages)",
+    "Hacker News",
     "GitHub new repositories",
     "Europol",
     "FBI IC3 alerts",
@@ -81,9 +84,6 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Help Net Security",
-    "Schneier on Security",
-    "Hacker News",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
