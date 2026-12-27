@@ -268,15 +268,15 @@
   },
   "2026-12-24": {
     "incident": 16,
-    "other": 160,
+    "other": 156,
     "policy": 1,
     "research": 7,
     "vulnerability": 5
   },
   "2026-12-25": {
-    "incident": 32,
-    "other": 232,
-    "vulnerability": 3
+    "incident": 30,
+    "other": 221,
+    "vulnerability": 2
   },
   "2026-12-26": {
     "incident": 46,
@@ -285,8 +285,8 @@
     "vulnerability": 2
   },
   "2026-12-27": {
-    "incident": 22,
-    "other": 93,
+    "incident": 24,
+    "other": 109,
     "policy": 3
   }
 }
