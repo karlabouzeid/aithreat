@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:05:47Z",
+  "updated_at": "2026-12-29T19:36:05Z",
   "wire_items": 800,
   "new_items": 852,
   "candidates": 0,
@@ -24,6 +24,7 @@
     "AI Incident Database",
     "BBC Technology",
     "The Guardian Technology",
+    "Google News (English)",
     "Google News (Français)",
     "Google News (Español)",
     "Google News (العربية)",
@@ -83,7 +84,6 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Google News (English)",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
