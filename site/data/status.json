@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T05:06:01Z",
+  "updated_at": "2026-12-30T05:35:49Z",
   "wire_items": 800,
-  "new_items": 798,
+  "new_items": 845,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -24,13 +24,16 @@
     "AI Incident Database",
     "BBC Technology",
     "The Guardian Technology",
+    "Google News (English)",
     "Google News (Français)",
+    "Google News (Español)",
     "Google News (العربية)",
     "Google News (中文)",
     "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
+    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -81,9 +84,6 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Google News (English)",
-    "Google News (Español)",
-    "Kaspersky Securelist",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
