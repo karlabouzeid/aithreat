@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T21:35:48Z",
+  "updated_at": "2026-12-30T22:05:49Z",
   "wire_items": 800,
-  "new_items": 837,
+  "new_items": 831,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -55,7 +55,6 @@
     "Europol",
     "FBI IC3 alerts",
     "Google News chatbot harm (EN)",
-    "Google News chatbot harm (FR)",
     "Google News chatbot harm (ES)",
     "BIS press releases",
     "BIS central bankers speeches",
@@ -85,7 +84,8 @@
   "feeds_failed": [
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "Google News chatbot harm (العربية)"
+    "Google News chatbot harm (العربية)",
+    "Google News chatbot harm (FR)"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
