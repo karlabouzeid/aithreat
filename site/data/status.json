@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T01:05:48Z",
+  "updated_at": "2026-12-31T01:36:05Z",
   "wire_items": 800,
-  "new_items": 826,
+  "new_items": 827,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -10,9 +10,7 @@
     "The Hacker News",
     "SecurityWeek",
     "Dark Reading",
-    "The Register",
     "CyberScoop",
-    "Krebs on Security",
     "WIRED Security",
     "Help Net Security",
     "Infosecurity Magazine",
@@ -77,15 +75,17 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
-    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "The Register",
+    "Krebs on Security",
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "US FDA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
