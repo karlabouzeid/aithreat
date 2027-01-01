@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T11:05:46Z",
+  "updated_at": "2027-01-01T11:35:43Z",
   "wire_items": 800,
-  "new_items": 806,
+  "new_items": 858,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -79,13 +79,13 @@
     "US FDA",
     "US Election Assistance Commission",
     "UN News",
-    "Elysee (France)"
+    "Elysee (France)",
+    "Google News (official warnings)"
   ],
   "feeds_failed": [
     "US court filings (CourtListener)",
     "Reddit r/netsec",
-    "Google News chatbot harm (EN)",
-    "Google News (official warnings)"
+    "Google News chatbot harm (EN)"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
