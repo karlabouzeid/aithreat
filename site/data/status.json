@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T22:05:44Z",
+  "updated_at": "2027-01-01T22:13:53Z",
   "wire_items": 800,
-  "new_items": 802,
+  "new_items": 794,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -12,7 +12,6 @@
     "Dark Reading",
     "The Register",
     "CyberScoop",
-    "Krebs on Security",
     "WIRED Security",
     "Help Net Security",
     "Infosecurity Magazine",
@@ -33,7 +32,6 @@
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
-    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -84,6 +82,8 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Krebs on Security",
+    "Kaspersky Securelist",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
