@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T02:35:45Z",
+  "updated_at": "2027-01-01T03:05:53Z",
   "wire_items": 800,
-  "new_items": 824,
+  "new_items": 810,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -12,7 +12,6 @@
     "Dark Reading",
     "The Register",
     "CyberScoop",
-    "Krebs on Security",
     "WIRED Security",
     "Help Net Security",
     "Infosecurity Magazine",
@@ -28,12 +27,9 @@
     "Google News (Français)",
     "Google News (Español)",
     "Google News (العربية)",
-    "Google News (中文)",
-    "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
-    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -77,15 +73,19 @@
     "UK government news",
     "UK DSIT",
     "US FTC",
-    "US FDA",
     "US Election Assistance Commission",
     "UN News",
     "Elysee (France)",
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Krebs on Security",
+    "Google News (中文)",
+    "Google News (Русский)",
+    "Kaspersky Securelist",
     "US court filings (CourtListener)",
-    "Reddit r/netsec"
+    "Reddit r/netsec",
+    "US FDA"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
