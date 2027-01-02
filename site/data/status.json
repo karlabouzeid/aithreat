@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T07:06:00Z",
+  "updated_at": "2027-01-02T07:35:42Z",
   "wire_items": 800,
-  "new_items": 795,
+  "new_items": 811,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -29,9 +29,11 @@
     "Google News (Español)",
     "Google News (العربية)",
     "Google News (中文)",
+    "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
+    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -82,8 +84,6 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
-    "Google News (Русский)",
-    "Kaspersky Securelist",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
