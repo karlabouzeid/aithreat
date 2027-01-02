@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T13:35:41Z",
+  "updated_at": "2027-01-02T14:05:46Z",
   "wire_items": 800,
-  "new_items": 811,
+  "new_items": 787,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -21,7 +21,6 @@
     "Microsoft Security Blog",
     "CISA Advisories",
     "Simon Willison (prompt injection)",
-    "AI Incident Database",
     "BBC Technology",
     "The Guardian Technology",
     "Google News (English)",
@@ -84,6 +83,7 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "AI Incident Database",
     "US court filings (CourtListener)",
     "Reddit r/netsec"
   ],
