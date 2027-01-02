@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T06:35:38Z",
+  "updated_at": "2027-01-02T07:06:00Z",
   "wire_items": 800,
-  "new_items": 806,
+  "new_items": 795,
   "candidates": 0,
   "incidents": 568,
   "feeds_ok": [
@@ -29,11 +29,9 @@
     "Google News (Español)",
     "Google News (العربية)",
     "Google News (中文)",
-    "Google News (Русский)",
     "CrowdStrike",
     "SentinelOne Labs",
     "Check Point Research",
-    "Kaspersky Securelist",
     "ESET WeLiveSecurity",
     "Cisco Talos",
     "Zscaler ThreatLabz",
@@ -57,6 +55,7 @@
     "Google News chatbot harm (EN)",
     "Google News chatbot harm (العربية)",
     "Google News chatbot harm (FR)",
+    "Google News chatbot harm (ES)",
     "BIS press releases",
     "BIS central bankers speeches",
     "Financial Stability Board",
@@ -83,9 +82,10 @@
     "Google News (official warnings)"
   ],
   "feeds_failed": [
+    "Google News (Русский)",
+    "Kaspersky Securelist",
     "US court filings (CourtListener)",
-    "Reddit r/netsec",
-    "Google News chatbot harm (ES)"
+    "Reddit r/netsec"
   ],
   "triage": "free mode: sorted by keyword rules (no AI)"
 }
